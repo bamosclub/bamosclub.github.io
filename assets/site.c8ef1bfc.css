@@ -565,3 +565,7 @@ span.lien[data-o]{text-decoration:underline}
   .tableau-empile td[data-l]{font-size:15px;color:var(--gris)}
   .tableau-empile td[data-l]::before{content:attr(data-l) " : "}
 }
+
+/* Pages compagnie : réseau saison par saison */
+.reseau tr.arretee td{color:var(--gris-clair)}
+.reseau tr.arretee a{color:var(--gris-clair)}
