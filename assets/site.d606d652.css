@@ -569,3 +569,13 @@ span.lien[data-o]{text-decoration:underline}
 /* Pages compagnie : réseau saison par saison */
 .reseau tr.arretee td{color:var(--gris-clair)}
 .reseau tr.arretee a{color:var(--gris-clair)}
+
+/* Pages compagnie : en-tête titre + inscription à gauche, tableau à palettes et présentation à droite */
+@media (min-width:961px){.compagnie-hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}}
+.compagnie-hero h1{font-size:clamp(36px,4.2vw,56px)}
+.compagnie-hero-texte,.compagnie-hero-cote{display:flex;flex-direction:column;gap:20px;min-width:0}
+.compagnie-hero-texte .lead{margin-top:0}
+.compagnie-hero-texte .hero-inscription{margin:4px 0 0}
+.compagnie-hero .logo-compagnie{margin-bottom:0}
+.compagnie-presentation{display:flex;flex-direction:column;gap:10px}
+.compagnie-presentation p{margin:0;font-size:16px;line-height:1.55;color:var(--gris)}
