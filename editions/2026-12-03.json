@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-03",
- "prix_releves_le": "2026-12-02",
+ "prix_releves_le": "2026-12-03",
  "weekends": [
   {
    "rang": 1,
@@ -47,7 +47,7 @@
     "vol": "FR6476"
    },
    "conges": 1.0,
-   "prix_vol_ar": 52,
+   "prix_vol_ar": 51,
    "url": "https://bamosclub.com/nantes/marseille"
   },
   {
@@ -71,7 +71,7 @@
     "vol": "FR6772"
    },
    "conges": 0.0,
-   "prix_vol_ar": 66,
+   "prix_vol_ar": 58,
    "url": "https://bamosclub.com/nantes/marseille"
   },
   {
@@ -95,35 +95,11 @@
     "vol": "FR6772"
    },
    "conges": 0.0,
-   "prix_vol_ar": 88,
+   "prix_vol_ar": 87,
    "url": "https://bamosclub.com/nantes/marseille"
   },
   {
    "rang": 5,
-   "destination": "Montpellier",
-   "iata": "MPL",
-   "pays": "France",
-   "aller": {
-    "date": "2027-01-07",
-    "jour": "jeudi",
-    "depart": "17:45",
-    "compagnie": "Volotea",
-    "vol": "V7 2552"
-   },
-   "retour": {
-    "date": "2027-01-10",
-    "jour": "dimanche",
-    "depart": "20:55",
-    "arrivee_nantes": "22:15",
-    "compagnie": "Volotea",
-    "vol": "V7 2553"
-   },
-   "conges": 1.5,
-   "prix_vol_ar": 70,
-   "url": "https://bamosclub.com/nantes/montpellier"
-  },
-  {
-   "rang": 6,
    "destination": "Montpellier",
    "iata": "MPL",
    "pays": "France",
@@ -147,6 +123,30 @@
    "url": "https://bamosclub.com/nantes/montpellier"
   },
   {
+   "rang": 6,
+   "destination": "Montpellier",
+   "iata": "MPL",
+   "pays": "France",
+   "aller": {
+    "date": "2027-01-07",
+    "jour": "jeudi",
+    "depart": "17:45",
+    "compagnie": "Volotea",
+    "vol": "V7 2552"
+   },
+   "retour": {
+    "date": "2027-01-10",
+    "jour": "dimanche",
+    "depart": "20:55",
+    "arrivee_nantes": "22:15",
+    "compagnie": "Volotea",
+    "vol": "V7 2553"
+   },
+   "conges": 1.5,
+   "prix_vol_ar": 76,
+   "url": "https://bamosclub.com/nantes/montpellier"
+  },
+  {
    "rang": 7,
    "destination": "Montpellier",
    "iata": "MPL",
@@ -167,7 +167,7 @@
     "vol": "V7 2125"
    },
    "conges": 0.0,
-   "prix_vol_ar": 86,
+   "prix_vol_ar": 90,
    "url": "https://bamosclub.com/nantes/montpellier"
   },
   {
@@ -215,7 +215,7 @@
     "vol": "FR2232"
    },
    "conges": 0.5,
-   "prix_vol_ar": 108,
+   "prix_vol_ar": 111,
    "url": "https://bamosclub.com/nantes/londres"
   },
   {
@@ -239,7 +239,7 @@
     "vol": "FR2232"
    },
    "conges": 0.5,
-   "prix_vol_ar": 110,
+   "prix_vol_ar": 113,
    "url": "https://bamosclub.com/nantes/londres"
   },
   {
