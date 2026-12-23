@@ -1,0 +1,222 @@
+{
+ "edition": "2026-12-24",
+ "prix_releves_le": "2026-12-23",
+ "weekends": [
+  {
+   "rang": 1,
+   "destination": "Marseille",
+   "iata": "MRS",
+   "pays": "France",
+   "aller": {
+    "date": "2027-02-06",
+    "jour": "samedi",
+    "depart": "08:40",
+    "compagnie": "Ryanair",
+    "vol": "FR6477"
+   },
+   "retour": {
+    "date": "2027-02-08",
+    "jour": "lundi",
+    "depart": "06:20",
+    "arrivee_nantes": "07:50",
+    "compagnie": "Ryanair",
+    "vol": "FR6772"
+   },
+   "conges": 0.0,
+   "prix_vol_ar": 66,
+   "url": "https://bamosclub.com/nantes/marseille"
+  },
+  {
+   "rang": 2,
+   "destination": "Strasbourg",
+   "iata": "SXB",
+   "pays": "France",
+   "aller": {
+    "date": "2027-01-01",
+    "jour": "vendredi",
+    "depart": "13:45",
+    "compagnie": "Volotea",
+    "vol": "V7 2640"
+   },
+   "retour": {
+    "date": "2027-01-04",
+    "jour": "lundi",
+    "depart": "16:10",
+    "arrivee_nantes": "17:45",
+    "compagnie": "Volotea",
+    "vol": "V7 2641"
+   },
+   "conges": 1.0,
+   "prix_vol_ar": 117,
+   "url": "https://bamosclub.com/nantes/strasbourg"
+  },
+  {
+   "rang": 3,
+   "destination": "Montpellier",
+   "iata": "MPL",
+   "pays": "France",
+   "aller": {
+    "date": "2027-02-05",
+    "jour": "vendredi",
+    "depart": "21:30",
+    "compagnie": "Volotea",
+    "vol": "V7 2552"
+   },
+   "retour": {
+    "date": "2027-02-08",
+    "jour": "lundi",
+    "depart": "19:00",
+    "arrivee_nantes": "20:20",
+    "compagnie": "Volotea",
+    "vol": "V7 2553"
+   },
+   "conges": 1.0,
+   "prix_vol_ar": 70,
+   "url": "https://bamosclub.com/nantes/montpellier"
+  },
+  {
+   "rang": 4,
+   "destination": "Montpellier",
+   "iata": "MPL",
+   "pays": "France",
+   "aller": {
+    "date": "2027-02-13",
+    "jour": "samedi",
+    "depart": "11:00",
+    "compagnie": "Volotea",
+    "vol": "V7 2552"
+   },
+   "retour": {
+    "date": "2027-02-14",
+    "jour": "dimanche",
+    "depart": "20:55",
+    "arrivee_nantes": "22:15",
+    "compagnie": "Volotea",
+    "vol": "V7 2553"
+   },
+   "conges": 0.0,
+   "prix_vol_ar": 76,
+   "url": "https://bamosclub.com/nantes/montpellier"
+  },
+  {
+   "rang": 5,
+   "destination": "Montpellier",
+   "iata": "MPL",
+   "pays": "France",
+   "aller": {
+    "date": "2027-02-05",
+    "jour": "vendredi",
+    "depart": "21:30",
+    "compagnie": "Volotea",
+    "vol": "V7 2552"
+   },
+   "retour": {
+    "date": "2027-02-07",
+    "jour": "dimanche",
+    "depart": "15:25",
+    "arrivee_nantes": "16:45",
+    "compagnie": "Volotea",
+    "vol": "V7 2775"
+   },
+   "conges": 0.0,
+   "prix_vol_ar": 88,
+   "url": "https://bamosclub.com/nantes/montpellier"
+  },
+  {
+   "rang": 6,
+   "destination": "Londres",
+   "iata": "STN",
+   "pays": "Royaume-Uni",
+   "aller": {
+    "date": "2027-02-06",
+    "jour": "samedi",
+    "depart": "08:50",
+    "compagnie": "Ryanair",
+    "vol": "FR2231"
+   },
+   "retour": {
+    "date": "2027-02-08",
+    "jour": "lundi",
+    "depart": "10:55",
+    "arrivee_nantes": "13:20",
+    "compagnie": "Ryanair",
+    "vol": "FR2232"
+   },
+   "conges": 0.5,
+   "prix_vol_ar": 75,
+   "url": "https://bamosclub.com/nantes/londres"
+  },
+  {
+   "rang": 7,
+   "destination": "Londres",
+   "iata": "STN",
+   "pays": "Royaume-Uni",
+   "aller": {
+    "date": "2027-01-22",
+    "jour": "vendredi",
+    "depart": "16:05",
+    "compagnie": "Ryanair",
+    "vol": "FR8504"
+   },
+   "retour": {
+    "date": "2027-01-24",
+    "jour": "dimanche",
+    "depart": "14:15",
+    "arrivee_nantes": "16:40",
+    "compagnie": "Ryanair",
+    "vol": "FR2232"
+   },
+   "conges": 0.5,
+   "prix_vol_ar": 81,
+   "url": "https://bamosclub.com/nantes/londres"
+  },
+  {
+   "rang": 8,
+   "destination": "Londres",
+   "iata": "STN",
+   "pays": "Royaume-Uni",
+   "aller": {
+    "date": "2027-01-29",
+    "jour": "vendredi",
+    "depart": "16:05",
+    "compagnie": "Ryanair",
+    "vol": "FR8504"
+   },
+   "retour": {
+    "date": "2027-01-31",
+    "jour": "dimanche",
+    "depart": "14:15",
+    "arrivee_nantes": "16:40",
+    "compagnie": "Ryanair",
+    "vol": "FR2232"
+   },
+   "conges": 0.5,
+   "prix_vol_ar": 99,
+   "url": "https://bamosclub.com/nantes/londres"
+  },
+  {
+   "rang": 9,
+   "destination": "Palma de Majorque",
+   "iata": "PMI",
+   "pays": "Espagne",
+   "aller": {
+    "date": "2027-01-02",
+    "jour": "samedi",
+    "depart": "08:40",
+    "compagnie": "Volotea",
+    "vol": "V7 2800"
+   },
+   "retour": {
+    "date": "2027-01-05",
+    "jour": "mardi",
+    "depart": "08:20",
+    "arrivee_nantes": "10:10",
+    "compagnie": "Volotea",
+    "vol": "V7 2801"
+   },
+   "conges": 1.5,
+   "prix_vol_ar": 66,
+   "url": "https://bamosclub.com/nantes/palma-de-majorque"
+  }
+ ]
+}
