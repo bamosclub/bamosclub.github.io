@@ -114,6 +114,19 @@ section{padding:80px 0}
 .ailleurs-lien{font-size:17px}
 .ailleurs-lien a{font-weight:600}
 
+/* Vidéo de présentation : l'image et le bouton, puis le lecteur YouTube au clic */
+.video-accueil{border-bottom:1px solid var(--filet)}
+.video-accueil .wrap{display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,1fr);gap:56px;align-items:center}
+.video-accueil .titre-section{margin-bottom:0}
+.video{position:relative;aspect-ratio:16/9;background:var(--encre);border-radius:12px;overflow:hidden}
+.video-lien{display:block;height:100%}
+.video-lien img,.video iframe{display:block;width:100%;height:100%;border:0}
+.video-lien:focus-visible{outline-offset:-3px}
+.video-bouton{position:absolute;top:55%;left:50%;width:76px;height:76px;transform:translate(-50%,-50%);display:grid;place-items:center;border-radius:50%;background:var(--papier);color:var(--encre);transition:background-color .12s}
+.video-lien:hover .video-bouton{background:var(--canari)}
+@media (max-width:960px){.video-accueil .wrap{grid-template-columns:minmax(0,1fr);gap:24px}}
+@media (max-width:640px){.video-bouton{width:56px;height:56px}.video-bouton svg{width:34px;height:34px}}
+
 /* Un weekend, heure par heure */
 .semaine{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--filet-fort);border-radius:var(--rayon);overflow:hidden;background:var(--blanc)}
 .jour{padding:22px 22px 24px;border-right:1px solid var(--filet);display:flex;flex-direction:column;gap:12px;min-width:0}
