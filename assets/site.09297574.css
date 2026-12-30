@@ -54,7 +54,7 @@ p{margin:0}
 .picto{width:40px;height:40px;flex-shrink:0}
 section{padding:80px 0}
 .titre-section{display:flex;flex-direction:column;gap:12px;margin-bottom:32px}
-.titre-section p{color:var(--gris);font-size:19px;max-width:38em}
+.titre-section p{color:var(--gris);font-size:19px;max-width:38em;text-wrap:pretty}
 .note{font-size:15px;color:var(--gris)}
 
 /* Barre du haut */
@@ -161,37 +161,147 @@ section{padding:80px 0}
 @media (max-width:960px){.deux-tiers .wrap{grid-template-columns:minmax(0,1fr);gap:24px}}
 @media (max-width:640px){.video-bouton{width:56px;height:56px}.video-bouton svg{width:34px;height:34px}}
 
-/* Trois formats : cartes d'embarquement */
 .lame{border-top:1px solid var(--filet);border-bottom:1px solid var(--filet);background:var(--papier)}
-.formats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.format{position:relative;display:grid;grid-template-columns:minmax(0,1fr);background:var(--blanc);border:1px solid var(--filet-fort);border-radius:12px;overflow:hidden}
-.format-corps{padding:20px 20px 16px;display:flex;flex-direction:column;gap:10px;min-width:0}
-.format-tete{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.format-nom{font:600 15px/1.2 var(--texte);color:var(--gris)}
-.format-route{font:700 34px/1 var(--tableau);letter-spacing:.02em}
-.format-route span{color:var(--gris-clair);font-weight:600;margin:0 .15em}
-.format h3{font-size:24px}
-.format-dates{font:700 17px/1.3 var(--tableau);letter-spacing:.03em;text-transform:uppercase;display:flex;flex-direction:column}
-.format-dates span{font:400 15px/1.3 var(--texte);letter-spacing:0;text-transform:none;color:var(--gris)}
-.format-vols{display:flex;flex-direction:column;gap:8px;padding:12px 0 2px;border-top:1px solid var(--filet)}
-.format-vols div{display:flex;justify-content:space-between;gap:12px;font-size:16px}
-.format-vols b{font:700 18px/1.3 var(--tableau);white-space:nowrap}
-.format-vols small{display:block;color:var(--gris);font-size:14px}
-.format-talon{position:relative;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;border-top:2px dashed var(--filet-fort);background:var(--papier)}
-.format-talon::before,.format-talon::after{content:"";position:absolute;top:-11px;width:20px;height:20px;border-radius:50%;background:var(--papier);border:1px solid var(--filet-fort)}
-.format-talon::before{left:-11px}.format-talon::after{right:-11px}
-.format-prix{display:flex;flex-direction:column;gap:2px}
-.format-prix .prix{font-size:26px;align-self:flex-start}
-.format-prix small{color:var(--gris);font-size:14px;line-height:1.3}
-.format-total{font-size:15px;color:var(--gris);text-align:right;max-width:13em}
-.formats-note{margin-top:20px;color:var(--gris);font-size:16px}
+/* ===== Accueil, sous le premier écran ===== */
+.lame-encre{background:var(--encre);color:var(--papier);border-bottom:0}
+.lame-encre .titre-section p{color:var(--sur-encre)}
+.lame-encre .video{background:#000;box-shadow:0 0 0 1px #34343F}
 
-/* Seul ou avec Bamos */
-.versus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--encre)}
-.versus-tete{font:700 20px/1.2 var(--titre);padding:16px 24px 14px 0}
-.versus-tete.bamos{padding-left:24px;background:var(--canari)}
-.versus-cel{padding:16px 24px 16px 0;border-top:1px solid var(--filet);font-size:17px;line-height:1.45;color:var(--gris)}
-.versus-cel.bamos{padding-left:24px;color:var(--encre);background:#FFF3B8}
+/* Les villes en photo */
+.envies{background:var(--encre);color:var(--papier);padding:72px 0 56px}
+.envies h2{font-size:clamp(34px,4.6vw,58px);line-height:1;letter-spacing:-.018em}
+.envies h2 span{display:block;font:700 clamp(18px,2vw,24px)/1.2 var(--titre);letter-spacing:0;color:var(--canari);margin-top:14px}
+.envies-grille{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:32px}
+.envie{position:relative;display:block;height:318px;border-radius:14px;overflow:hidden;background:#2C2C37;color:var(--papier);text-decoration:none}
+.envie img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.envie:not(.envie-toutes)::after{content:"";position:absolute;inset:38% 0 0;background:linear-gradient(transparent,rgba(12,12,17,.88))}
+.envie-bas{position:absolute;left:16px;right:16px;bottom:62px;z-index:1}
+.envie-bas strong{display:block;font:800 31px/1 var(--titre)}
+.envie-quand{display:block;font:600 16px/1.25 var(--texte);margin-top:5px}
+.envie-prix{position:absolute;left:16px;bottom:16px;z-index:1;background:var(--canari);color:var(--encre);border-radius:6px;padding:0 9px 2px;font:800 28px/1.25 var(--titre)}
+.envie-remise{position:absolute;top:12px;right:12px;z-index:1;background:var(--papier);color:var(--encre);border-radius:6px;padding:3px 9px 4px;font:800 19px/1.2 var(--titre)}
+.envie-toutes{background:var(--canari);color:var(--encre);padding:18px;display:flex;flex-direction:column}
+.envie-toutes strong{font:800 104px/.86 var(--titre);letter-spacing:-.03em}
+.envie-toutes span{font:700 20px/1.2 var(--titre);margin-top:10px}
+.envie-toutes b{margin-top:auto;font:700 17px/1.3 var(--texte);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.envies a:focus-visible{outline-color:var(--papier)}
+.envies-note{margin-top:20px;font-size:14px;line-height:1.45;color:#B9B9C3}
+.envies-note details{margin-top:4px}
+.envies-note summary{cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.envies-note details p{margin-top:6px;font-size:12px}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){.envie img{transition:transform .35s ease}.envie:hover img{transform:scale(1.05)}}
+
+/* Le mail : le jour et l'heure de l'envoi, puis l'aperçu */
+.mail .wrap{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr);gap:60px;align-items:center}
+.mail h2,.conges h2,.total h2{font-size:clamp(34px,4.3vw,54px);line-height:1;letter-spacing:-.016em}
+.mail-texte>p{text-wrap:pretty;font-size:19px;line-height:1.5;margin-top:18px;color:var(--gris)}
+.coches{list-style:none;margin:20px 0 26px;padding:0;display:flex;flex-direction:column;gap:9px;font:700 21px/1.25 var(--titre)}
+.coches li{padding-left:32px;position:relative}
+.coches li::before{content:"";position:absolute;left:3px;top:.16em;width:9px;height:16px;border:solid var(--encre);border-width:0 4px 4px 0;transform:rotate(42deg)}
+.mail .form-legal{margin-top:10px;font-size:14px}
+.mail .form-legal a{white-space:nowrap;margin-right:4px}
+.mail-visuel{position:relative;min-width:0}
+.reveil{display:flex;gap:6px;margin-bottom:14px}
+.reveil .palette{flex:1 1 0;padding:.06em 0 .1em;text-align:center;font:800 84px/1 var(--titre);border-radius:10px;white-space:nowrap}
+.reveil .reveil-heure{flex:1.75 1 0;margin-left:12px;color:var(--papier)}
+.courrier{background:var(--blanc);border:2px solid var(--encre);border-radius:14px;padding:16px}
+.courrier-tete{display:flex;align-items:center;gap:12px}
+.courrier-avatar svg{width:44px;height:44px;border-radius:50%}
+.courrier-tete p{display:flex;flex:1;justify-content:space-between;align-items:baseline;gap:12px;font-size:17px;line-height:1.2}
+.courrier-tete p span{font-size:15px;color:var(--gris)}
+.courrier-objet{text-wrap:balance;font:800 25px/1.15 var(--titre);margin:13px 0 14px}
+.courrier .panneau{--fs:16px;padding:16px 11px 12px}
+.courrier .panneau-pied{font-size:15px}
+.courrier-note{font-size:14px;line-height:1.4;color:var(--gris);margin-top:10px}
+
+/* Les congés : trois weekends sur la même frise */
+.conges{background:var(--ciel)}
+.conges .titre-section p{color:var(--encre)}
+.paliers{display:flex;flex-direction:column;border-top:2px solid var(--encre)}
+.palier{display:grid;grid-template-columns:200px minmax(0,1fr) 124px;gap:32px;align-items:center;padding:26px 0;border-bottom:1px solid var(--filet);text-decoration:none}
+.palier:last-child{border-bottom:0;padding-bottom:0}
+.palier-jours{display:flex;align-items:center;gap:12px}
+.palier-jours b{font:800 92px/.8 var(--titre);letter-spacing:-.03em}
+.palier-jours span{font:700 21px/1.1 var(--titre);max-width:4em}
+.palier .frise-jour{background:#B4D3EA;border-right-color:var(--ciel);color:#33424E}
+.palier .frise-jour b{color:var(--encre)}
+.palier .frise-weekend{background:var(--encre);color:var(--canari);font-size:clamp(17px,1.9vw,25px);padding:0 8px;white-space:nowrap}
+.palier-heures{font-size:16px;line-height:1.35;margin-top:15px}
+.palier-prix{text-align:right}
+.palier-prix .palette{font:800 38px/1.2 var(--titre);border-radius:8px}
+.palier-prix small{display:block;font:600 15px/1.2 var(--texte);margin-top:6px}
+.palier:hover .palier-heures{text-decoration:underline;text-underline-offset:3px}
+.conges a:focus-visible{outline-color:var(--encre)}
+
+/* Le budget : un ticket, trois façons de dormir */
+.total .wrap{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr);gap:26px 60px}
+.total-texte{align-self:end}.total-bouton{align-self:start}.ticket{grid-column:2;grid-row:1 / span 2}
+.total-texte p{font-size:19px;line-height:1.5;margin-top:18px;color:var(--gris)}
+.ticket{position:relative;background:var(--blanc);border:2px solid var(--encre);border-radius:14px;overflow:hidden}
+.ticket-titre{display:flex;justify-content:space-between;align-items:baseline;gap:4px 16px;flex-wrap:wrap;padding:20px 24px 0}
+.ticket-titre strong{font:800 34px/1 var(--titre)}
+.ticket-titre span{font-size:17px;color:var(--gris)}
+.ticket-choix{display:flex;gap:8px;padding:18px 24px 6px}
+.ticket-choix label{flex:1 1 0;display:grid;place-items:center;text-align:center;min-height:52px;border:2px solid var(--encre);border-radius:8px;padding:6px 8px;font:700 17px/1.1 var(--titre);cursor:pointer}
+.ticket-choix label:hover{background:var(--sable)}
+.ticket-gamme{display:none}
+.ticket dl{margin:0;padding:4px 24px 8px;min-height:196px}
+.ticket dl div{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:11px 0;border-bottom:1px solid var(--filet)}
+.ticket dl div:last-child{border-bottom:0}
+.ticket dt{font-size:18px;line-height:1.25}
+.ticket dt small{display:block;font-size:14px;line-height:1.35;color:var(--gris);margin-top:2px}
+.ticket dd{margin:0;font:700 20px/1.2 var(--titre);white-space:nowrap}
+.ticket-total{display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--canari);border-top:2px dashed var(--encre);padding:16px 24px}
+.ticket-total span{font:700 20px/1.15 var(--titre)}
+.ticket-total strong{font:800 36px/1 var(--titre);white-space:nowrap}
+.ticket-note{font-size:14px;line-height:1.4;color:var(--gris);padding:12px 24px 16px}
+#g-economique:checked~.ticket-choix [for=g-economique],#g-standard:checked~.ticket-choix [for=g-standard],#g-confort:checked~.ticket-choix [for=g-confort]{background:var(--encre);color:var(--canari)}
+#g-economique:checked~[data-gamme=economique],#g-standard:checked~[data-gamme=standard],#g-confort:checked~[data-gamme=confort]{display:block}
+.ticket input:focus-visible~.ticket-choix{outline:3px solid var(--encre);outline-offset:-4px;border-radius:12px}
+/* Dans le mail, les congés à poser restent visibles sur téléphone */
+@container (max-width:470px){
+  .courrier .panneau-cols,.courrier .panneau-ligne{--fs:13px;gap:5px;grid-template-columns:calc(6.3 * var(--fs)) minmax(0,1fr) calc(5.9 * var(--fs)) calc(3.7 * var(--fs))}
+  .courrier .panneau-ligne .r,.courrier .panneau-cols .r{display:block}
+  .courrier .panneau-cols{font-size:12px}
+}
+@container (max-width:300px){
+  .courrier .panneau-cols,.courrier .panneau-ligne{grid-template-columns:calc(6.3 * var(--fs)) minmax(0,1fr) calc(3.7 * var(--fs))}
+  .courrier .panneau-ligne .r,.courrier .panneau-cols .r{display:none}
+}
+@media (max-width:360px){.palier .frise-weekend{font-size:15px;white-space:normal}}
+
+@media (max-width:960px){
+  .mail .wrap,.total .wrap{grid-template-columns:minmax(0,1fr);gap:36px}
+  .total .wrap{gap:24px}.ticket{grid-column:1;grid-row:auto}
+  .envies-grille{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .palier{grid-template-columns:minmax(0,1fr) auto;gap:16px 20px}
+  .palier-frise{grid-column:1 / -1;grid-row:2}
+}
+@media (max-width:640px){
+  .envies{padding:48px 0 40px}
+  .envies-grille{gap:10px;margin-top:24px}
+  .envie{height:228px;border-radius:12px}
+  .envie-bas{left:12px;right:10px;bottom:52px}.envie-bas strong{font-size:25px}
+  .envie-quand{font-size:14px}
+  .envie-prix{left:12px;bottom:12px;font-size:23px}
+  .envie-remise{top:8px;right:8px;font-size:16px;padding:2px 7px 3px}
+  .envie-toutes{padding:14px}.envie-toutes strong{font-size:76px}.envie-toutes span{font-size:17px;margin-top:8px}.envie-toutes b{font-size:15px}
+  .mail-texte>p,.total-texte p{font-size:17px;margin-top:14px}
+  .coches{font-size:19px;margin:16px 0 20px}
+  .reveil{gap:4px;margin-bottom:10px}.reveil .palette{font-size:52px;border-radius:7px}.reveil .reveil-heure{margin-left:8px}
+  .courrier{padding:12px}
+  .courrier-objet{font-size:22px;margin:11px 0 12px}
+  .courrier .panneau{--fs:15px;padding:14px 10px 10px}
+  .total-bouton .btn{width:100%}
+  .palier{padding:22px 0}
+  .palier-jours b{font-size:68px}.palier-jours span{font-size:19px}
+  .palier-prix .palette{font-size:32px}
+  .palier .frise-weekend{font-size:17px}
+  .palier-heures{font-size:15px}
+  .ticket-titre,.ticket-choix,.ticket-total,.ticket-note{padding-left:16px;padding-right:16px}.ticket dl{padding-left:16px;padding-right:16px;min-height:0}
+  .ticket-choix{gap:6px}.ticket-choix label{font-size:15px;padding:6px 4px}
+  .ticket-total strong{font-size:29px}.ticket-total span{font-size:18px}
+}
 
 /* FAQ */
 .faq{display:flex;flex-direction:column;border-top:2px solid var(--encre)}
@@ -378,7 +488,7 @@ span.lien[data-o]{text-decoration:underline}
 /* ===== Écrans moyens ===== */
 @media (max-width:960px){
   .landing-hero .wrap,.dest-hero .wrap,.cta .wrap,.deux,.ailleurs,.coeur-large{grid-template-columns:minmax(0,1fr)}
-  .formats,.gammes{grid-template-columns:minmax(0,1fr)}
+  .gammes{grid-template-columns:minmax(0,1fr)}
   .cartes{grid-template-columns:repeat(2,minmax(0,1fr))}
   .savoir{grid-template-columns:minmax(0,1fr)}
   .pied-grille{grid-template-columns:1fr 1fr}
@@ -388,11 +498,6 @@ span.lien[data-o]{text-decoration:underline}
   .coeur-large .photo{min-height:220px}
   .board-cols,.board-ligne{grid-template-columns:116px minmax(0,1fr) 90px 72px 12px}
   .board .pays-c{display:none}
-  .versus{grid-template-columns:minmax(0,1fr)}
-  .versus-tete.seul,.versus-cel.seul{display:none}
-  .versus-cel.bamos{padding-left:16px}
-  .versus-tete.bamos{padding-left:16px}
-  .versus-paire{display:contents}
 }
 @media (max-width:960px){
   .landing-hero{padding:18px 0 40px}
@@ -438,7 +543,6 @@ span.lien[data-o]{text-decoration:underline}
   .maj-long{display:none}.maj-court{display:inline}
   .board-pied{font-size:13px;flex-wrap:wrap}
   .coeur-corps h3{font-size:34px}
-  .format-route{font-size:30px}
   .faq summary{font-size:19px}
 }
 
